@@ -1,0 +1,40 @@
+url: https://byandell-syseth.github.io/ewingGIS/
+template:
+  bootstrap: 5
+  bootswatch: cosmo
+
+navbar:
+  structure:
+    left:  [home_site, reference, demos, github]
+    right: [search]
+  components:
+    home_site:
+      text: Software Portal
+      href: https://byandell-syseth.github.io/syseth_code/
+    reference:
+      text: Reference
+      href: reference/index.html
+    demos:
+      text: Demos
+      href: https://byandell-syseth.github.io/ewingApp/demos/
+
+reference:
+  - title: "Ecosystem & Isle Royale Simulations"
+    desc: "Spatial predator-prey simulations built on the ewing competing-risks engine."
+    contents:
+      - init_ecosystem_sim
+      - run_ecosystem_sim
+      - ggplot_ecosystem_sim
+      - init_isle_royale_sim
+      - run_isle_royale_sim
+      - ggplot_isle_royale_sim
+  - title: "Spatial Overlays & Offline Landscape Bundles"
+    desc: "Hexagonal habitat and watershed overlays, cached site bundles, and landmarks."
+    contents:
+      - create_isle_royale_hex_overlay
+      - add_habitat_hex_overlay
+      - add_watershed_hex_overlay
+      - get_habitat_features
+      - get_fallback_habitat_features
+      - get_isle_royale_cache_file
+      - get_moose_landmarks

@@ -1,0 +1,30 @@
+Package: ewingGIS
+Title: Ecological Spatial GIS Layer for Bland Ewing's Systems Ethology
+Version: 0.1.0
+Date: 2026-12-31
+Author: Brian S. Yandell <yandell@stat.wisc.edu>
+Maintainer: Brian S. Yandell <yandell@stat.wisc.edu>
+Description: Ecological spatial overlays, offline landscape site bundles, and
+    hexagonal-dispersal predator-prey simulations (including Isle Royale) built
+    on the ewing event-driven competing-risks engine.
+License: GPL-3
+URL: https://byandell-syseth.github.io/ewingGIS/,
+    https://github.com/byandell-syseth/ewingGIS
+BugReports: https://github.com/byandell-syseth/ewingGIS/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    ewing,
+    ggplot2,
+    rlang,
+    sf,
+    utils
+Suggests:
+    cowplot,
+    testthat (>= 3.0.0),
+    watershed
+Remotes:
+    byandell-syseth/ewing,
+    byandell-envsys/watershed
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
