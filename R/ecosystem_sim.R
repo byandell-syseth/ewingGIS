@@ -32,9 +32,6 @@ init_ecosystem_sim <- function(ecosystem = "isle_royale",
   
   # Load historical benchmark time series data if available for this ecosystem
   csv_path <- ewing::get_site_cache_file("wolf_moose.csv", site = ecosystem)
-  if (csv_path == "" || !file.exists(csv_path)) {
-    csv_path <- system.file(file.path("doc", ecosystem, "wolf_moose.csv"), package = "ewing")
-  }
   
   hist_data <- NULL
   if (file.exists(csv_path)) {
